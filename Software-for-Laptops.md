@@ -1,8 +1,12 @@
 These are the software programs we need on all of the software laptops:
 * Chrome
 * [Git](https://git-scm.com/install/windows)
+  * UNLESS specified otherwise bellow, use default settings
   * set default editor to notepad(not notepad++)
   * override the default branch name to 'main'
+  * set line ending config to Unix-style
+  * Use the windows default console
+  * make git pull to only ever fast-forward
 * [Intellij](https://www.jetbrains.com/idea/download/?section=windows)
   * install Android plugin
   * Install android SDK
