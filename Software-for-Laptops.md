@@ -2,6 +2,7 @@ These are the software programs we need on all of the software laptops:
 * Chrome
 * [Git](https://git-scm.com/install/windows)
   * set default editor to notepad(not notepad++)
+  * override the default branch name to 'main'
 * [Intellij](https://www.jetbrains.com/idea/download/?section=windows)
   * install Android plugin
   * Install android SDK
