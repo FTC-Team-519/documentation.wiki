@@ -1,10 +1,15 @@
 These are the software programs we need on all of the software laptops:
 * Chrome
-* Intellij
-* Java
-* REVHardware Client
-* Git
+* [Git](https://git-scm.com/install/windows)
+* [Intellij](https://www.jetbrains.com/idea/download/?section=windows)
+  * install Android plugin
+  * Install android SDK
+    * Install an android SDK by trying to create an android project with Intellij, it should prompt you to install an android SDK, chose the latest version, then exit the project creation screen after the android version has finished installing
+* [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client/gs/install)
 
 Here are things we need to do to start using the laptops for FTC
 * Set up git token for intellij
-* Set up android studio for intellij
+  * use the ftc519 github token
+  * it should be the same one on all of the laptops
+* log into github with ftc519 on chrome, this will take a while and require Spencer(the mentor) to use 2FA to do
+  * please NEVER log out of ftc519, it is a pain to relog in
