@@ -4,7 +4,7 @@ These are the software programs we need on all of the software laptops:
   * UNLESS specified otherwise bellow, use default settings
   * set default editor to notepad(not notepad++)
   * override the default branch name to 'main'
-  * set line ending config to Unix-style
+  * Set line endings: Checkout as-is, commit as Unix-style
   * Use the windows default console
   * make git pull to only ever fast-forward
 * [Intellij](https://www.jetbrains.com/idea/download)
