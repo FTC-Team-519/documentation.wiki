@@ -1,6 +1,6 @@
 These are the software programs we need on all of the software laptops:
 * Chrome
-* [Git](https://git-scm.com/install)
+* [Git](https://git-scm.com)
   * UNLESS specified otherwise bellow, use default settings
   * set default editor to notepad(not notepad++)
   * override the default branch name to 'main'
