@@ -8,6 +8,7 @@ These are the software programs we need on all of the software laptops:
   * Use the windows default console
   * make git pull to only ever fast-forward
 * [Intellij](https://www.jetbrains.com/toolbox-app/)
+  * Agree to user agreement but not helping with usage statistics
   * install Android plugin
   * Install android SDK
     * Install an android SDK by trying to create an android project with Intellij, it should prompt you to install an android SDK, chose the latest version, then exit the project creation screen after the android version has finished installing
