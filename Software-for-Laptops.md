@@ -20,7 +20,11 @@ These are the software programs we need on all of the software laptops:
     * You will probably need to scroll to the bottom to find it.
     * Scroll back to the top to watch the progress
   * Install IntelliJ IDEA
-    
+    * UNLESS specified otherwise bellow, use default settings
+    * Go through the setup screens
+    * Check IntelliJ IDEA desktop shortcut
+    * Add "Open Folder as Project"
+    * .java file association
   
   * Install android SDK
     * Install an android SDK by trying to create an android project with Intellij, it should prompt you to install an android SDK, chose the latest version, then exit the project creation screen after the android version has finished installing
