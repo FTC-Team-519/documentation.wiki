@@ -9,6 +9,7 @@ These are the software programs we need on all of the software laptops:
   * make git pull to only ever fast-forward
 * [Intellij](https://www.jetbrains.com/toolbox-app/)
   * Create a new `tool/jetbrains` directory in a convenient location
+  * Run the installer downloaded from the above link
   * Agree to user agreement but not helping with usage statistics
   * Open the gear menu in the top right
     * Go to Settings -> Tools
