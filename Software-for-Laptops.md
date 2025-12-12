@@ -34,7 +34,10 @@ These are the software programs we need on all of the software laptops:
   * Install Team 519 Code 
     * Open the FtcRobotController-[year] folder
     * Right click on the explorer background and select "Open in Terminal"
-    
+    * Run `git clone https://github.com/FTC-Team-519/519-[year].git` (replace [year])
+    * Open the `settings.gradle` file in Notepad
+    * Add a line to the bottom of the file `include ':519-[year]'` (replace [year])
+    * Save file
 
   * Run IntelliJ  
   * Install android SDK
