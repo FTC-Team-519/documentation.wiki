@@ -34,6 +34,7 @@ These are the software programs we need on all of the software laptops:
   * Install Team 519 Code 
     * Open the FtcRobotController-[year] folder
     * Right click on the explorer background and select "Open in Terminal"
+    
 
   * Run IntelliJ  
   * Install android SDK
