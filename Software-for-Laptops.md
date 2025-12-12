@@ -26,8 +26,15 @@ These are the software programs we need on all of the software laptops:
     * Add "Open Folder as Project"
     * .java file association
   * Install Base FTC Project Code
+    * Create a new FTC_code folder on the Desktop (if it doesn't exist)
     * Download zip file from https://github.com/FIRST-Tech-Challenge/FtcRobotController/archive/refs/heads/master.zip
-  
+    * Right click on the file and pick "Extract All..."
+    * Rename the newly extracted folder to replace "master" with the current year (e.g. 2025)
+    * Move the FtcRobotController-[year] folder into the FTC_code folder created above
+  * Install Team 519 Code 
+    * Open the FtcRobotController-[year] folder
+    * Right click on the explorer background and select "Open in Terminal"
+
   * Run IntelliJ  
   * Install android SDK
     * Install an android SDK by trying to create an android project with Intellij, it should prompt you to install an android SDK, chose the latest version, then exit the project creation screen after the android version has finished installing
