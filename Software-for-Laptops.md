@@ -7,8 +7,8 @@ These are the software programs we need on all of the software laptops:
   * Set line endings: Checkout as-is, commit as Unix-style
   * Use the windows default console
   * make git pull to only ever fast-forward
-* Create a new `tool/jetbrains` directory in a convenient location
 * [Intellij](https://www.jetbrains.com/toolbox-app/)
+  * Create a new `tool/jetbrains` directory in a convenient location
   * Agree to user agreement but not helping with usage statistics
   * Open the gear menu in the top right
     * Go to Settings -> Tools
