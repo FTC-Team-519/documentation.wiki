@@ -40,7 +40,8 @@ These are the software programs we need on all of the software laptops:
     * Save file
   * Run IntelliJ
     * Right click on the `FtcRobotController-[year]` folder -> Show more options -> Open Folder as IntelliJ IDEA Project
-
+    * Check Trust all projects
+    * Click Trust 'FTC_code' folder
 
   * Install android SDK
     * Install an android SDK by trying to create an android project with Intellij, it should prompt you to install an android SDK, chose the latest version, then exit the project creation screen after the android version has finished installing
