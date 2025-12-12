@@ -7,9 +7,20 @@ These are the software programs we need on all of the software laptops:
   * Set line endings: Checkout as-is, commit as Unix-style
   * Use the windows default console
   * make git pull to only ever fast-forward
+* Create a new `tool/jetbrains` directory in a convenient location
 * [Intellij](https://www.jetbrains.com/toolbox-app/)
   * Agree to user agreement but not helping with usage statistics
-  * install Android plugin
+  * Open the gear menu in the top right
+    * Go to Settings -> Tools
+    * Enter the path to `tools/jetbrains` created above into the "Tools installation location"
+    * Enable "Update all tools automatically"
+    * Click "Apply"
+  * Install Android Studio
+    * You will probably need to scroll to the bottom to find it.
+    * Scroll back to the top to watch the progress
+  * Install IntelliJ IDEA
+    
+  
   * Install android SDK
     * Install an android SDK by trying to create an android project with Intellij, it should prompt you to install an android SDK, chose the latest version, then exit the project creation screen after the android version has finished installing
 * [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client/gs/install)
