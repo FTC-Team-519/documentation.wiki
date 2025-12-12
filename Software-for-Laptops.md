@@ -25,6 +25,8 @@ These are the software programs we need on all of the software laptops:
     * Check IntelliJ IDEA desktop shortcut
     * Add "Open Folder as Project"
     * .java file association
+  * Install Base FTC Project Code
+    * Download zip file from https://github.com/FIRST-Tech-Challenge/FtcRobotController/archive/refs/heads/master.zip
   
   * Run IntelliJ  
   * Install android SDK
