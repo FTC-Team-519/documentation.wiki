@@ -42,6 +42,14 @@ These are the software programs we need on all of the software laptops:
     * Right click on the `FtcRobotController-[year]` folder -> Show more options -> Open Folder as IntelliJ IDEA Project
     * Check Trust all projects
     * Click Trust 'FTC_code' folder
+  * Install JDK via IntelliJ
+    * Once project is open in IntelliJ, click on hamburger menu in top row and select Project Structure...
+    * Select the SDK: ComboBox option where it probably says "<No SDK>" (in red),  Pull down the menu to Download JDK...
+    * Set Version to 17 (supports compiling JDK 1.8 binaries necessary for Android)
+      Select IBM Semeru...
+      Leave default Installation Location
+    * Set Language Level to 8
+    * Press OK
 
   * Install android SDK
     * Install an android SDK by trying to create an android project with Intellij, it should prompt you to install an android SDK, chose the latest version, then exit the project creation screen after the android version has finished installing
