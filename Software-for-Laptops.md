@@ -48,8 +48,13 @@ These are the software programs we need on all of the software laptops:
     * Set Version to 17 (supports compiling JDK 1.8 binaries necessary for Android)
     * Select IBM Semeru...
     * Leave default Installation Location
+    * Press Download
     * Set Language Level to 8
     * Press OK
+  * Build the project
+    * Click on the hamburger menu in the top row and select Build -> Build Project
+    * Select the icon that looks like a Hammer on the lower-left side (may have a green light on it), and the window layout will change to show the output of the build.  The first build will take a while as Maven needs to pull down LOTS of dependencies.  Be confident that the build will succeed eventually!
+
 
   * Install android SDK
     * Install an android SDK by trying to create an android project with Intellij, it should prompt you to install an android SDK, chose the latest version, then exit the project creation screen after the android version has finished installing
