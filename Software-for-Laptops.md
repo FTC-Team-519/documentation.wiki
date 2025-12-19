@@ -25,6 +25,7 @@ These are the software programs we need on all of the software laptops:
     * Check IntelliJ IDEA desktop shortcut
     * Add "Open Folder as Project"
     * .java file association
+* FTC Code and Configuration
   * Install Base FTC Project Code
     * Create a new FTC_code folder on the Desktop (if it doesn't exist)
     * Download zip file from https://github.com/FIRST-Tech-Challenge/FtcRobotController/archive/refs/heads/master.zip
@@ -51,8 +52,15 @@ These are the software programs we need on all of the software laptops:
     * Press Download
     * Set Language Level to 8
     * Press OK
-  * Build the project
-    * Click on the hamburger menu in the top row and select Build -> Build Project
+  * Run Android Studio, install Android SDK
+    * Shortly after starting, the Android Studio Setup Wizard will appear.  Click the Next button.
+    * Select Custom Install Type, press Next.
+    * Make sure that Android 16 that supports API 36 is being installed (that is backwards compatible to API 30 which is what we need).  Press Next
+    * Press Next, and on the following screen press the radio button next to Accept, press Next again.  Android SDK will being downloading and will take a while to install.
+
+
+
+
     * Select the icon that looks like a Hammer on the lower-left side (may have a green light on it), and the window layout will change to show the output of the build.  The first build will take a while as Maven needs to pull down LOTS of dependencies.  Be confident that the build will succeed eventually!
 
 
