@@ -52,7 +52,8 @@ These are the software programs we need on all of the software laptops:
     * Press Download
     * Set Language Level to 8
     * Press OK
-  * Run Android Studio, install Android SDK
+  * Installation of Android SDK
+    * Start up Android Studio
     * Shortly after starting, the Android Studio Setup Wizard will appear.  Click the Next button.
     * Select Custom Install Type, press Next.
     * Make sure that Android 16 that supports API 36 is being installed (that is backwards compatible to Android 11, API 30 which is what we need).  Press Next
