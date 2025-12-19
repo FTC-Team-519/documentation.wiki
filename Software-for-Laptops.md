@@ -65,12 +65,6 @@ These are the software programs we need on all of the software laptops:
     * Open Build, Execution, Deployment -> Build Tools -> Gradle.  On the right side of the window find the ComboBox labeled GradleJDK.  Pull that down to Download JDK...  (just like we did in IntelliJ).  We're again going to select Version 17, and Vendor IBM Semeru, then press Download.  Back on the main Settings window, press OK.
     * On the lower left edge, click the Hammer icon to open the Build panel.
     * In the Build panel, press the upper left icon that looks like a Hammer to kick off a build.  The Build should complete, but will have deprecation warnings - that is okay!
-
-
-
-
-  * Install android SDK
-    * Install an android SDK by trying to create an android project with Intellij, it should prompt you to install an android SDK, chose the latest version, then exit the project creation screen after the android version has finished installing
 * [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client/gs/install)
 
 Here are things we need to do to start using the laptops for FTC
