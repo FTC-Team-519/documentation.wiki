@@ -67,6 +67,7 @@ These are the software programs we need on all of the software laptops:
     * On the lower left edge, click the Hammer icon to open the Build panel.
     * In the Build panel, press the upper left icon that looks like a Hammer to kick off a build.  The Build should complete, but will have deprecation warnings - that is okay!
 * [REV Hardware Client](https://docs.revrobotics.com/rev-hardware-client/gs/install)
+* [LEGO Education SPIKE Prime Software](https://education.lego.com/en-us/downloads/spike-app/software/)
 
 Here are things we need to do to start using the laptops for FTC
 * Set up git token for intellij
