@@ -19,12 +19,12 @@ These are the software programs we need on all of the software laptops:
   * Install Android Studio
     * You will probably need to scroll to the bottom to find it.
     * Scroll back to the top to watch the progress
-  * Install IntelliJ IDEA
-    * UNLESS specified otherwise bellow, use default settings
-    * Go through the setup screens
-    * Check IntelliJ IDEA desktop shortcut
-    * Add "Open Folder as Project"
-    * .java file association
+* Install [IntelliJ IDEA](https://www.jetbrains.com/idea/download/)
+  * UNLESS specified otherwise bellow, use default settings
+  * Go through the setup screens
+  * Check IntelliJ IDEA desktop shortcut
+  * Add "Open Folder as Project"
+  * .java file association
 * FTC Code and Configuration
   * Install Base FTC Project Code
     * Create a new FTC_code folder on the Desktop (if it doesn't exist)
