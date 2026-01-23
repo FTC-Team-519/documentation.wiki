@@ -26,7 +26,7 @@ These are the FRC software programs we need on all of the software laptops
     * select `Install for me only`
     * Accept the license agreemnt
     * Create a desktop shortcut
-  * 
+*  
 
 
 
