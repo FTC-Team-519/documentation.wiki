@@ -1,4 +1,6 @@
 These are the FRC software programs we need on all of the software laptops
+
+MAKE SURE YOU HAVE SMART APP CONTROL OFF
 * [[WPILib|https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html]]
   * download from link above (it will take a while to download)
   * Right click the `.iso` file in the `Downloads` folder, then `open with > Windows Explorer` (give it a second, it's slow)
